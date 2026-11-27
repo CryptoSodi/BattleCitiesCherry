@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "generator": {
     "name": "unity-cli",
-    "version": "1.0.0-beta.13"
+    "version": "1.1.0"
   },
   "outcome": "success",
   "exitCode": 0,
-  "startedAt": "2026-11-21T04:37:15.029Z",
-  "endedAt": "2026-11-21T04:39:17.798Z",
+  "startedAt": "2026-11-27T08:42:57.796Z",
+  "endedAt": "2026-11-27T08:54:17.436Z",
   "editor": {
     "version": "6000.6.0f1",
     "changeset": "f7f8ed4d1e24",
@@ -16,19 +16,19 @@
   "build": {
     "target": "WebGL",
     "executeMethod": "BattleCities.Editor.AutomationBuild.Build",
-    "outputPath": "Builds/Releases/1.0.36/WebGL/20261121-043713-38be92ff",
-    "logFile": "Builds/Automation/20261121-043713-38be92ff/unity-build.log"
+    "outputPath": "Builds/Releases/1.0.52/WebGL/20261127-084256-f48dd57e",
+    "logFile": "Builds/Automation/20261127-084256-f48dd57e/unity-build.log"
   },
   "source": {
     "vcs": "git",
-    "revision": "dbe00db7ccf633c1960efe6436302a14a4df084e",
+    "revision": "f64439be1976bd3d5903d20ca88340ccf94b3122",
     "dirty": true
   },
   "packages": {
     "source": "packages-lock.json",
     "entries": {
-      "com.community.seekerconnect.unity": "https://github.com/CryptoSodi/solana-seeker-connect-unity.git?path=Packages/com.community.seekerconnect.unity#2af326d4855407537b95f217aa0a4c1bfc89176b",
       "com.playsolana.psdk": "https://github.com/playsolana/PlaySolana.Unity-SDK.git",
+      "com.solana.unity_sdk": "https://github.com/CryptoSodi/Solana.Unity-SDK.git#dca18e8f6064b2907e02676aa52437be89686dd8",
       "com.unity.2d.sprite": "1.0.0",
       "com.unity.ai.assistant": "2.19.0-pre.2",
       "com.unity.ai.navigation": "2.0.14",
