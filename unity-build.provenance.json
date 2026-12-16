@@ -6,8 +6,8 @@
   },
   "outcome": "success",
   "exitCode": 0,
-  "startedAt": "2026-11-27T08:42:57.796Z",
-  "endedAt": "2026-11-27T08:54:17.436Z",
+  "startedAt": "2026-12-16T01:34:28.487Z",
+  "endedAt": "2026-12-16T01:44:13.513Z",
   "editor": {
     "version": "6000.6.0f1",
     "changeset": "f7f8ed4d1e24",
@@ -16,12 +16,12 @@
   "build": {
     "target": "WebGL",
     "executeMethod": "BattleCities.Editor.AutomationBuild.Build",
-    "outputPath": "Builds/Releases/1.0.52/WebGL/20261127-084256-f48dd57e",
-    "logFile": "Builds/Automation/20261127-084256-f48dd57e/unity-build.log"
+    "outputPath": "Builds/Releases/1.0.53/WebGL/20261216-013425-258b7274",
+    "logFile": "Builds/Automation/20261216-013425-258b7274/unity-build.log"
   },
   "source": {
     "vcs": "git",
-    "revision": "f64439be1976bd3d5903d20ca88340ccf94b3122",
+    "revision": "ebeccc87ba1fed4bee0b6b29ae788e3a7ee4b3c3",
     "dirty": true
   },
   "packages": {
