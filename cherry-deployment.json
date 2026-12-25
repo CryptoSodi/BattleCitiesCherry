@@ -1,8 +1,8 @@
 {
-  "version": "1.0.58",
-  "sourceCommit": "503c0d737556a817122daee54f4ced85e90196a1",
-  "archiveSha256": "62d8dcf27cc660cd14044c85461461eaa7dc3547e33528d2a7ef61e241626277",
+  "version": "1.0.59",
+  "sourceCommit": "5c27b9280ce0dc274059f146e1048a1ff78c0ef6",
+  "archiveSha256": "44efc94d314e1c2b5d227c4251f58286aec7599a482a22ea80512f11f8309fcb",
   "cherryScriptSha256": "2a32eff9a8956f87da84bb40400c97583ff315340e2984e2bf2454a1f6a1ab2f",
-  "deploymentId": "61d1c95aea654b14b47354cb53bd3c56",
+  "deploymentId": "c47436a73091435db3dad66f21706b77",
   "repository": "CryptoSodi/BattleCitiesUnity"
 }
